@@ -1,6 +1,14 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
-  "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "appName": "IPCAM",
+  "packageName": "com.web2apk.ipcamaild",
+  "orientation": "portrait",
+  "permissions": [
+    "notification",
+    "camera",
+    "video",
+    "audio",
+    "file_manager",
+    "vibrate",
+    "wake_lock"
+  ]
 }
